@@ -13,7 +13,7 @@ September 11th, 2020
 
 | What | Who  |
 |------|------|
-| Frontend | * __HTML, CSS, JavaScript, React__ <br><br> ⋅⋅* **_Francisco_**: I will design a visually appealing frontend using React in order to create a smooth user experience.</div> <br><br> - **_Boyeong_**: Since I am not that experienced, so give me anything if there is tedious things to do whenever you do your jobs. |
+| Frontend | *__HTML, CSS, JavaScript, React__ <br><br> ⋅⋅* **_Francisco_**: I will design a visually appealing frontend using React in order to create a smooth user experience.</div> <br><br> - **_Boyeong_**: Since I am not that experienced, so give me anything if there is tedious things to do whenever you do your jobs. |
 | Backend (Server Architecture) | __Node.js, Express.js__ <br><br> - **_William_**: I’ll design the backend apis, routes, authentication, authorisation, using nodejs, express, passportjs, jwt, bcrypt, etc. |
 | Backend (Database Schema Design) | __MongoDB__ <br><br> - **_William_**: I’ll create the database schemas using the mongoose library, connecting to a mongodb instance using the mongoose client. <br><br> - **_Rahin_**: Help build and define database structure to enable creation of thorough user data profiles. |
 | Matching Algorithm | - **_Atta_**: I will research potential matching algorithms and/or tweak existing ones to work for our application. Potentially adding weighted questions for both employers and prospective employees to assist with matching. <br><br> - **_Rahin_**: Help build a strong matching algorithm through researching existing matching algorithms. |

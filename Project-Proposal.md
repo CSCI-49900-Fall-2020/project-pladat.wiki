@@ -1,9 +1,4 @@
-# Title
-PlaDat: Placement Dating 
-
-
-
-# Date
+# PlaDat: Placement Dating 
 September 4th, 2020
 
 

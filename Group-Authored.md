@@ -18,6 +18,6 @@ Previous: (9/4 Project proposal)[] | (9/8 What each member can do)[]
 | Backend (Server Architecture) | - Node.js, Express.js <br> - William: I’ll design the backend apis, routes, authentication, authorisation, using nodejs, express, passportjs, jwt, bcrypt, |
 | Backend (Database Schema Design) | - MongoDB <br> - William: I’ll create the database schemas using the mongoose library, connecting to a mongodb instance using the mongoose client. <br> - Rahin: Help build and define database structure to enable creation of thorough user data profiles. |
 | Matching Algorithm | - Atta: I will research potential matching algorithms and/or tweak existing ones to work for our application. Potentially adding weighted questions for both employers and prospective employees to assist with matching. <br> - Rahin: Help build a strong matching algorithm through researching existing matching algorithms. |
-| Documentation | - Boyeong - I’d love to, but my english isn’t that fluent so I would leave it (writing) to someone else. However, I can definitely help it with things like organizing. |
+| Documentation | - Boyeong: I’d love to, but my english isn’t that fluent so I would leave it (writing) to someone else. However, I can definitely help it with things like organizing. |
 | Unit Testing | - Group <br> - Atta - I will create various test cases and ensure that behavior in all aspects is acting as expected. |
 | Deployment | - AWS, Heroku, Docker <br> - Deciding on AWS, or Docker. |

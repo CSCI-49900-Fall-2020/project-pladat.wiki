@@ -17,7 +17,8 @@ September 4th, 2020
 Job placements for promising students benefit both students and employers tremendously. Students gain valuable experience, mentorship, and often financial incentive while employers improve their existing resources in personnel, help staff with mentoring and management, and hire potential long-term employees. Searching for these placements can be an anxious time in a student’s life. Employers similarly can find it difficult to find qualified candidates to fill these placements. Students looking to engage in placements with potential employers can use our service to “match” to these opportunities. Employers and students will both register with our service and provide details of placement opportunities and student capabilities. Our matching algorithm then will provide strong candidates for employers and suggested placements for students to review in order to find the match possible.
 
 # List of features
-* __Candidate like tab__: Allow employers to see candidates who “like” their opportunities <br>
+* __Candidate like tab__: Allow employers to see candidates who “like” their opportunities 
+<br><br>
 * __Student like tab__: Allow students to see any candidates that “like” the resumes of prospective placements
 * __Targeted follow up function__: Allow employers to highlights aspects and respond directly to interesting resume information or student interview prompts
 * __Versatile file uploads__: Upload features for different file types of resumes, job descriptions, profile pictures, job site picture, employers may upload the video to display workplace culture in action

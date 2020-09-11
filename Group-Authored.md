@@ -14,8 +14,7 @@ Previous: (9/4 Project proposal)[] | (9/8 What each member can do)[]
 
 | What | Who  |
 |------|------|
-| Frontend | 
-- HTML, CSS, JavaScript, React 
+| Frontend | - HTML, CSS, JavaScript, React 
 - Francisco: I will design a visually appealing frontend using React in order to create a smooth user experience.  
 - Boyeong: Since I am not that experienced, so give me anything if there is tedious things to do whenever you do your jobs |
 | Backend (Server Architecture) |

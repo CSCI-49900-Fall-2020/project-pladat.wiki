@@ -1,4 +1,4 @@
-# PlaDat: Job Placement Dating
+# PlaDat: Job(Paid Internship) Placement Dating
 September 11th, 2020
 
 # Group Members

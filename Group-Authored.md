@@ -18,5 +18,5 @@ September 11th, 2020
 | Backend (Database Schema Design) | __MongoDB__ <br><br> - **_William_**: I’ll create the database schemas using the mongoose library, connecting to a mongodb instance using the mongoose client. <br> - **_Rahin_**: Help build and define database structure to enable creation of thorough user data profiles. |
 | Matching Algorithm | - **_Atta_**: I will research potential matching algorithms and/or tweak existing ones to work for our application. Potentially adding weighted questions for both employers and prospective employees to assist with matching. <br> - **_Rahin_**: Help build a strong matching algorithm through researching existing matching algorithms. |
 | Documentation | - **_Boyeong_**: I’d love to, but my English isn’t that fluent so I would leave it (writing) to someone else. However, I can definitely help it with things like organizing. |
-| Unit Testing | - **_Group_** <br><br> - **_Atta_**: I will create various test cases and ensure that behavior in all aspects is acting as expected. |
+| Unit Testing | - **_Group_** <br> - **_Atta_**: I will create various test cases and ensure that behavior in all aspects is acting as expected. |
 | Deployment | __AWS, Heroku, Docker__ <br><br> - Deciding on AWS, or Docker. |

@@ -12,7 +12,8 @@ Previous: (9/4 Project proposal)[] | (9/8 What each member can do)[]
 # Group Authored
 (what each group member is expecting to do and what we are going to use?)
 
-| What | Who |
+| What | Who  |
+|------|------|
 | Frontend |
 - HTML, CSS, JavaScript, React
 - Francisco - I will design a visually appealing frontend using React in order to create a smooth user experience. 

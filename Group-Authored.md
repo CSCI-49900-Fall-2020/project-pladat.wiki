@@ -1,6 +1,5 @@
 # PlaDat 
 September 11th, 2020
-Previous: (9/4 Project proposal)[] | (9/8 What each member can do)[]
 
 # Group Members
 * William Darko (williamliamdarko@gmail.com)

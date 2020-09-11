@@ -1,4 +1,4 @@
-# PlaDat: Job Placement Dating 
+# PlaDat: Job(Paid Internship) Placement Dating 
 September 4th, 2020
 
 

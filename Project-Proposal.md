@@ -39,8 +39,4 @@ Job placements for promising students benefit both students and employers tremen
 # Test Plan
 Throughout the development of the app, we’ll conduct unit tests to ensure at the very least that our programmers are working as intended. These unit tests will heavily focus on making sure whatever matching algorithm we use matches employers to students as intended, and that our backend is secure, and provides reliable data, guiding the business logic on the frontend.
 <br><br> (Added on September 15, 2020) <br>
-Fill the database with dummy data to see if the matching algorithm is working as intended. As well as also test both the student view and employer view to ensure that everything is behaving as expected. Filling out employer prompts from a student perspective as well as testing Premium.
-<br><br>
-By creating full profiles for mock students and employers to test the profile pages and like tabs.
-<br><br>
-Then tweak some aspects of those profiles to have some controlled variables and multiple very similar accounts to ensure that the weighting on the algorithm is working as intended.
+Fill the database with dummy data to see if the matching algorithm is working as intended. As well as also test both the student view and employer view to ensure that everything is behaving as expected. Filling out employer prompts from a student perspective as well as testing Premium by creating full profiles for mock students and employers to test the profile pages and like tabs. Then tweak some aspects of those profiles to have some controlled variables and multiple very similar accounts to ensure that the weighting on the algorithm is working as intended.

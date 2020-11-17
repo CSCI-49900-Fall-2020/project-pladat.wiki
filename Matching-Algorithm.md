@@ -42,7 +42,7 @@ And finally, they will be asked questions based on the employer’s preferences 
 - Expected Graduation Year 
 - Extracurricular
 - Award 
-- Experience(ADDED) 
+- Experience
 - Skills
    -will be expanded later
 

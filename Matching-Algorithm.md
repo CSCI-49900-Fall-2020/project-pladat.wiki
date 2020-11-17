@@ -1,5 +1,4 @@
-# Matching Algorithm Notes
-written by Rahin
+Written by Rahin
 
 Generally going to have answers in drop-down/multiple choice form where student preferences can be compared to employer answers and vice versa. 
 

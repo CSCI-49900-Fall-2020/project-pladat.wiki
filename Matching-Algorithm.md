@@ -10,12 +10,14 @@ The questions will come in 3 parts.
 
 Students will fill out standard questions that do not affect the matching algorithm. 
 They will be asked for their preferences on certain questions that will check against each potential employer’s information (weighted). 
-And finally they will be asked questions based on the employer’s preferences (also weighted).
-
+And finally, they will be asked questions based on the employer’s preferences (also weighted).
+<br>
+<br>
+<br>
 
 # Data Members (student)
 
-**Part 1** Non-weighted
+**Part 1:** Non-weighted
 - Birthday - No weight
 - Phone Number - No weight
 - Resume - No weight
@@ -24,16 +26,16 @@ And finally they will be asked questions based on the employer’s preferences (
 - Linkedin - No weight
 - Website - No weight
 
-**Part 2** Preferences (preference answers of employers)
+**Part 2:** Preferences (preference answers of employers)
 
-**Part 3** Answers to Employer Preferences
+**Part 3:** Answers to Employer Preferences
 
-1. GPA
-- (0 - 0.5)
-- (0.51 - 1.5)
-- (1.51 - 2.5)
-- (2.51-3.5)
-- (3.51 - 4)
+- GPA
+   - (0 - 0.5)
+   - (0.51 - 1.5)
+   - (1.51 - 2.5)
+   - (2.51-3.5)
+   - (3.51 - 4)
 
 2. Distance?? - How to gauge distance (Maybe distance should be a toggle. If within 25miles, you can potentially match otherwise won’t even calculate) 
 

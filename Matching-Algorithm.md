@@ -15,75 +15,76 @@ And finally they will be asked questions based on the employer’s preferences (
 
 # Data Members (student)
 
-**Part 1. Non-weighted**
-Birthday - No weight
-Phone Number - No weight
-Resume - No weight
-Photo(NO) - No weight if included
-School - No weight
-Linkedin - No weight
-Website - No weight
+**Part 1** Non-weighted
+- Birthday - No weight
+- Phone Number - No weight
+- Resume - No weight
+- Photo(NO) - No weight if included
+- School - No weight
+- Linkedin - No weight
+- Website - No weight
 
-**Part 2. Preferences (preference answers of employers)**
+**Part 2** Preferences (preference answers of employers)
 
-**Part 3. Answers to Employer Preferences:**
+**Part 3** Answers to Employer Preferences
 
-GPA
+1. GPA
 - (0 - 0.5)
 - (0.51 - 1.5)
 - (1.51 - 2.5)
 - (2.51-3.5)
 - (3.51 - 4)
 
-Distance?? - How to gauge distance (Maybe distance should be a toggle. If within 25miles, you can potentially match otherwise won’t even calculate) 
+2. Distance?? - How to gauge distance (Maybe distance should be a toggle. If within 25miles, you can potentially match otherwise won’t even calculate) 
 
-Major, Minor
+3. Major, Minor
 - List of majors
-Expected Graduation Year 
-Extracurricular
-Award 
-Experience(ADDED) 
-Skills
+4. Expected Graduation Year 
+5. Extracurricular
+6. Award 
+7. Experience(ADDED) 
+8. Skills
 -will be expanded later
 
 # Data Members (recruiter) (as of 10/9/20)
 
-**Part 1: Non-weighted:**
-Company Name - No weight
-Phone Number - No weight
-Website - No weight
-Description - No weight
-CEO - No weight
-Founded Year - No weight
-Headquarters - No weight
-Recruiter Info
-Name  - No weight
-Email - No weight
+**Part 1** Non-weighted
+- Company Name - No weight
+- Phone Number - No weight
+- Website - No weight
+- Description - No weight
+- CEO - No weight
+- Founded Year - No weight
+- Headquarters - No weight
+- Recruiter Info
+- Name  - No weight
+- Email - No weight
 Title - No weight
 Company - No weight
 
-**Part 2: Preferences (preference answers of students)**
+**Part 2** Preferences (preference answers of students)
 
-**Part 3: Answers to Student Preferences:**
-Company Size
+**Part 3** Answers to Student Preferences
+1. Company Size
 - Small (1-10 people)
 - Medium (11 - 25 people)
 - Large (25+ people)
 
-Distance?? - Must be in range to be considered in algorithm but how to gauge distance
+2. Distance?? - Must be in range to be considered in the algorithm but how to gauge distance
 
-Salary (we can also put in hourly/salary ranges)
+3. Salary (we can also put in hourly/salary ranges)
 - Unpaid
 - Hourly
 - Salary 
 
-Internship Length
+4. Internship Length
 - 0-3 months
 - 4-6 months
 - 6-9 months
 - 9-12 months
 
-What do you want to do?   E.g. Software Engineering, Accounting / Job description?
+5. What do you want to do?
+E.g. Software Engineering, Accounting / Job description?
 
 # Process
 

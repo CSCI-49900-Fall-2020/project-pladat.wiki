@@ -1,4 +1,5 @@
-*Written by Rahin*
+*Written by Rahin on October 9, 2020*
+<br>
 <br>
 <br>
 Generally going to have answers in drop-down/multiple choice form where student preferences can be compared to employer answers and vice versa. 
@@ -12,9 +13,9 @@ They will be asked for their preferences on certain questions that will check ag
 And finally they will be asked questions based on the employer’s preferences (also weighted).
 
 
-# Data Members (student) (as of 10/9/20)
+# Data Members (student)
 
-**Part 1: Non-weighted:**
+**Part 1. Non-weighted**
 Birthday - No weight
 Phone Number - No weight
 Resume - No weight
@@ -23,9 +24,9 @@ School - No weight
 Linkedin - No weight
 Website - No weight
 
-**Part 2: Preferences (preference answers of employers)**
+**Part 2. Preferences (preference answers of employers)**
 
-**Part 3: Answers to Employer Preferences:**
+**Part 3. Answers to Employer Preferences:**
 
 GPA
 - (0 - 0.5)

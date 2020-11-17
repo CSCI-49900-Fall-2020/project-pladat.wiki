@@ -15,7 +15,7 @@ And finally, they will be asked questions based on the employer’s preferences 
 <br>
 <br>
 
-# Data Members (student)
+# Student
 
 **Part 1:** Non-weighted
 - Birthday - No weight
@@ -46,7 +46,7 @@ And finally, they will be asked questions based on the employer’s preferences 
 - Skills
    -will be expanded later
 
-# Data Members (recruiter) (as of 10/9/20)
+# Recruiter
 
 **Part 1:** Non-weighted
 - Company Name - No weight

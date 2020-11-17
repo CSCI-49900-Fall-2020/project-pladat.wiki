@@ -45,7 +45,7 @@ Experience(ADDED)
 Skills
 -will be expanded later
 
-### Data Members (recruiter) (as of 10/9/20)
+# Data Members (recruiter) (as of 10/9/20)
 
 **Part 1: Non-weighted:**
 Company Name - No weight
@@ -84,7 +84,7 @@ Internship Length
 
 What do you want to do?   E.g. Software Engineering, Accounting / Job description?
 
-### Process
+# Process
 
 As Atta suggested, we can then store the preferences as 1 string to make comparisons easier. 
 

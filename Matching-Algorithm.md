@@ -1,6 +1,6 @@
 *Written by Rahin*
-
-
+<br>
+<br>
 Generally going to have answers in drop-down/multiple choice form where student preferences can be compared to employer answers and vice versa. 
 
 There will be fields that have no weight as well as optional questions and answers that can be fill-in but those do not affect matching algorithm results.
@@ -12,7 +12,7 @@ They will be asked for their preferences on certain questions that will check ag
 And finally they will be asked questions based on the employer’s preferences (also weighted).
 
 
-### Data Members (student) (as of 10/9/20)
+# Data Members (student) (as of 10/9/20)
 
 **Part 1: Non-weighted:**
 Birthday - No weight

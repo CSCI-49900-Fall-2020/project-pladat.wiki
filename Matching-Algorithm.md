@@ -1,4 +1,4 @@
-*Written by Rahin on October 9, 2020*
+*Written by **Rahin** on October 9, 2020*
 <br>
 <br>
 <br>
@@ -84,7 +84,7 @@ And finally, they will be asked questions based on the employer’s preferences 
 
 # Process
 
-As Atta suggested, we can then store the preferences as 1 string to make comparisons easier. 
+As **Atta** suggested, we can then store the preferences as 1 string to make comparisons easier. 
 
 For example, a student puts in hourly compensation preference denoted by choice B. That will be the first letter of the preference string. After a student fills out the rest of preferences, their preference string will be stored as ‘BBBACDABA’. 
 

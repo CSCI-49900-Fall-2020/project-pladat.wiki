@@ -1,6 +1,3 @@
-CSCI 499 | Professor Raffi Khatchadourian | December 18, 2020 
-William Darko | Rahin Rahman | Francisco Ruiz | Atta Saleh | Boyeong Yoon
-
 # PlaceMint  
 Abstract | Introduction | Main | Technical Details | Conclusions and Further Work | References
 

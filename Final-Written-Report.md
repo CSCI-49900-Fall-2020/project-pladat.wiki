@@ -50,5 +50,6 @@ PlaceMint team so far has implemented signup/login, email verification, general 
 
 
 ## References
-[PlaDat: Placement Dating for Students](https://docs.google.com/document/d/1tnZtSI8ZqtNjZnplGvwfXdsbQRj0LkFCUlazZ7Jxr5M/edit#heading=h.q09w7ntvx22x) | Original Project Proposal | shorturl.at/kwKQW
+[PlaDat: Placement Dating for Students](https://docs.google.com/document/d/1tnZtSI8ZqtNjZnplGvwfXdsbQRj0LkFCUlazZ7Jxr5M/edit#heading=h.q09w7ntvx22x) | Original Project Proposal
+
 

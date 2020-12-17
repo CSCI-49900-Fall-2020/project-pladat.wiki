@@ -53,7 +53,13 @@ where we specified that each user document is required to have a firstname, last
 
 Schema design also allows us to differentiate different types of data under the same collection. Take our User schema for instance. We have 3 different types of users: Student, Employer, Recruiter. Each are required to provide a firstname, lastname, email, and password. To avoid repeating this data in 4 different schemas (for the User schema, Student, Recruiter, and Employer), and in-fact creating 4 different collections, we put the data common to all types of users in the User schema, and make the Student, Employer, and Recruiter inherit that data, in a sort of OOP way. This avoids double work, and also, consolidates all types of users, under the same User Schema, while allowing us to still be able to differentiate between types of Users in the same collection.
 
+**(N)** NodeJS: We used NodeJS for a bulk of the backend server architecture. We used NodeJS for the routes, and also had crucial libraries that allowed us to listen to CRUD events (changes, insertions, deletions) in the database. Our entire worker bot that handles the CRON job handles it by using and listening for NodeJS events. 
 
+We used [@sendgrid/mail](https://www.npmjs.com/package/@sendgrid/mail), which allowed us to send emails via Twilio's SendGrid v3 API, in conjunction with [jsonwebtoken](https://www.npmjs.com/package/jsonwebtoken) for sending out verification emails and generating unique verification links for users. Jsonwebtoken allowed us to generate unique links for user verification as well as session tokens for once users are actually logged in. 
+
+To handle user logins, we used [body-parser](https://www.npmjs.com/package/body-parser) and [passport](https://www.npmjs.com/package/passport) as middleware. Body-parser allowed us to parse user input in a fluid manner, to then be authenticated with passport. We stored hashed versions of user passports in our MongoDB database, and used [bcrypt](https://www.npmjs.com/package/bcrypt) for hashing those passwords. Bcrypt allows us to generate a salt and hash user passwords with that salt, as well as verify that an input password matches a hashed password from our database. 
+
+As a finishing touch, we decided that users should be able to upload images onto their profiles, so we used [cloudinary](https://www.npmjs.com/package/cloudinary) to handle uploading local images. Cloudinary allows users to upload images and handles resizing and conversion of those images to fit with our card design.
 
 
 

@@ -3,8 +3,7 @@ Abstract | Introduction | Main | Technical Details | Conclusions and Further Wor
 
 
 ## Abstract
-**PlaceMint** is a database-driven, mobile-friendly web application to connect paid internship students with potential employers. Using a "dating" service metaphor, the site allows employers to post details of available internships and students to apply for internships.
-
+PlaceMint is a MERNs stack, a web application designed and developed to connect current students with potential employers. Using a “dating” service metaphor, the site allows employers to create job listings that appear in the form of a dating app profile (such as on dating apps like Bumble). “Swiping” left or right, students turn down or accept potential offers, respectively. Likewise, student profiles appear to employers, and recruiters on the platform (as they would on a traditional dating site); “swiping” left, or right, employers turn down potential candidates for their job offers or show interest, respectively.
 
 ## Introduction
 

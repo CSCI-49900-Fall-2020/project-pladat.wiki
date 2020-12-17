@@ -16,16 +16,8 @@ PlaceMint benefits both students and employers tremendously. Students gain valua
 > * **Boyeong**: Button activity loaders, page/view activity loaders
 
 ## Main
-Students and recruiters can easily sign up to PlaceMint using their email addresses. Once they login to the site, the site will ask them to fill out their brief profiles and then preferences on internships and candidates respectively. Students require to answer about their school, major, GPA, and internships they are looking for and recruiters require to answer about the internship details like a job description, salary, internship length. Next, the site will show the lists of the internships and candidates based on the preferences. Then, students and recruiters will select their choices by clicking the Like or Dislike buttons like dating application, Tinder. If both of them like each other, they can proceed with further steps like interviews, technical interviews, and etc. 
+Students and recruiters can easily sign up to PlaceMint using their email addresses. Once they login to the site, they will be asked to fill out their profiles and then preferences on internships and candidates respectively. Students are required to answer questions about which school they attended, what their major is, and what their GPA is, and internships they are looking for, and recruiters require to answer about the internship details like a job description, salary, internship length. Next, the site will show the lists of the internships and candidates based on the preferences. Then, students and recruiters will select their choices by clicking the Like or Dislike buttons like dating application, Tinder. If both of them like each other, they can proceed with further steps like interviews, technical interviews, and etc.
 
-* Design a Logo
-* Implement Login/Signup with Email Verification
-* Implement Student Profile Page
-* Implement Employer Profile Page
-* Implement Student - Recruiter Matching Algorithm using CRON Job
-* Implement Media for Main, Login/Signup, 404 Error Pages
-* Implement Media Queries for Mobile View
-* Implement Activity Loaders for Buttons and Pages
 
 
 ## Technical Details

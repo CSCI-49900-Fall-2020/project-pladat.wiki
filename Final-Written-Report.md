@@ -11,7 +11,7 @@ PlaceMint benefits both students and employers tremendously. Students gain valua
 **Contributions:**
 > * **William**: Backend (Server architecture, authentication, email-verification, real-time database, database architecture), front-end App state management (redux middleware, redux action creators, redux reducers), front-end pages (login, signup, verification, user info collection, 404, HOC’s for main pages, and views)
 > * **Rahin**: Front-end mobile design, initial matching algorithm implementation work, initial card implementation and design
-> * **Francisco**: Front-end
+> * **Francisco**: Front-end desktop design + mockups, including user settings page layout, color scheme throughout app, and assisted with the logo designn
 > * **Atta**: Logo design, front-end, initial algorithm design, help with initial card implementation and design
 > * **Boyeong**: Button activity loaders, page/view activity loaders
 
@@ -67,8 +67,8 @@ As a finishing touch, we decided that users should be able to upload images onto
 ## Related Work
 * Jumpstart (jumpstart.me) | Career & Networking Platform 
   - PlaceMint is inspired by their layout - main page, list of profiles, presentation of details.
-
 * Bumble (bumble.com) | Date, Meet, Network Better
+  - PlaceMint is inspired by the card layouts and swiping mechanism
 * Tinder (tinder.com) | Dating, Make Friends & Meet New People
   - PlaceMint is inspired by their like/dislike feature and chatting system once they matched.
 

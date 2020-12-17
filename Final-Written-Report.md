@@ -44,6 +44,29 @@ Unlike traditional tabular database architectures like SQL implemented databases
 
 For our particular usage, we have the collections: **User** (where all the registered, and email verified user documents are saved), **Job** (where employer listed jobs are saved),  **MatchProfile** (where the matching preference data for student, and employer users reside), **Match** (upon a match between employer and student, the match details are stored in this collection), and **Convo** (where the conversation data between a student, and and employer or recruiter is stored upon a match).
 
+Some benefits of using a relational database like MongoDB are:
+
+* **Easy access**: MongoDB handles the majority of the complex database operations such as sharding, modeling, cleaning duplicates, mapping, etc. This allows usage of a powerful cluster to be reduced to mere usage of MongoDB's library functions (or some framework like mongoose’s) to connect, read, and write data to the database.
+
+* **Schema design, and modelling**: Although MongoDB our atlas database is relational, and uses a document based models, we can still specify some key-value pairs each document should or should not have. Take this snippet of our user schema for instance:
+
+```js
+const GeneralUser = new Schema({
+    firstname: {type: String, required: true},
+    lastname: {type: String, required: true},
+    email: {type: String, requried: true},
+    isActive: {type: Boolean, default: false},
+    password: {type: String, required: true},
+    isVerified: {type: Boolean, default: false}
+})
+```
+where we specified that each user document is required to have a firstname, lastname, password, and email, but logistical data like `isActive`, and `isVerified` which aren't user inputs, but are still needed in the database, are set to false, to prevent any errors when new users are pushed to the database without those key-value pairs present.
+
+Schema design also allows us to differentiate different types of data under the same collection. Take our User schema for instance. We have 3 different types of users: Student, Employer, Recruiter. Each are required to provide a firstname, lastname, email, and password. To avoid repeating this data in 4 different schemas (for the User schema, Student, Recruiter, and Employer), and in-fact creating 4 different collections, we put the data common to all types of users in the User schema, and make the Student, Employer, and Recruiter inherit that data, in a sort of OOP way. This avoids double work, and also, consolidates all types of users, under the same User Schema, while allowing us to still be able to differentiate between types of Users in the same collection.
+
+
+
+
 
 
 ## Related Work

@@ -14,7 +14,7 @@ Abstract | Introduction | Main | Technical Details | Conclusions and Further Wor
 > * **William**: Backend (Server architecture, authentication, email-verification, real-time database, database architecture), front-end App state management (redux middleware, redux action creators, redux reducers), front-end pages (login, signup, verification, user info collection, 404, HOC’s for main pages, and views)
 > * **Rahin**: Front-end mobile design, initial matching algorithm implementation work, initial card implementation and design
 > * **Francisco**: Wireframing app look, front-end
-> * **Atta**: Logo design, front-end
+> * **Atta**: Logo design, front-end, initial algorithm design, help with initial card implementation and design
 > * **Boyeong**: Button activity loaders, page/view activity loaders
 
 ## Main

@@ -38,11 +38,11 @@ Students and recruiters can easily sign up to PlaceMint using their email addres
 
 ## Related Work
 * Jumpstart (jumpstart.me) | Career & Networking Platform 
- - PlaceMint is inspired by their layout - main page, list of profiles, presentation of details.
+  - PlaceMint is inspired by their layout - main page, list of profiles, presentation of details.
 
 * Bumble (bumble.com) | Date, Meet, Network Better
 * Tinder (tinder.com) | Dating, Make Friends & Meet New People
- - PlaceMint is inspired by their like/dislike feature and chatting system once they matched.
+  - PlaceMint is inspired by their like/dislike feature and chatting system once they matched.
 
 
 ## Conclusions and Further Work

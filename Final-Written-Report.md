@@ -55,8 +55,6 @@ Schema design also allows us to differentiate different types of data under the 
 
 **(E)** ExpressJS: We used ExpressJS as a minimal and flexible Node.js back-end web application framework that provides a robust set of features for our web and mobile versions of our application. The framework was essential for a myriad of HTTP utility methods and middleware for creating a robust API. Express provides a thin layer of fundamental web application features, without obscuring Node.js features that we were already familiar with. 
 
-[ExpressJS Diagram](https://www.google.com/url?sa=i&url=https%3A%2F%2Fblog.codeanalogies.com%2F2017%2F11%2F03%2Funderstanding-the-basics-of-express-js%2F&psig=AOvVaw2CyB-4Abr4HI4DIzEFrFiI&ust=1608339963185000&source=images&cd=vfe&ved=0CAIQjRxqFwoTCMiO47Sr1u0CFQAAAAAdAAAAABAD)
-
 The server stipulating an event-driven principle is the core element of interworking between ExpressJS and NodeJS. It is characterized by the lack of the data blockage during processing any received request. Such operation is achieved due to the parallel processing of data to avoid delaying the data flow. Therefore, a bigger number of requests can be processed by NodeJS in a more efficient way.
 
 Express is the basis for many popular web applications that want to be light and fast. It was great for our purposes because we only ever had to load packages and libraries that were necessary. This shrunk our application size dramatically while increasing efficiency of front-end and back-end communication. This is because many of the additional functionalities that Express brings are available as optional plug-ins. Many of the trickier situations when developing our API can be solved by the immense NPM packages that are designed specifically for ExpressJS.

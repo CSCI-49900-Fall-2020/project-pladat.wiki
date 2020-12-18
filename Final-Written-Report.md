@@ -1,4 +1,5 @@
-# PlaceMint  [Hosted App (https://mighty-fjord-37266.herokuapp.com/)](https://mighty-fjord-37266.herokuapp.com/)
+# PlaceMint  
+[Hosted App (https://mighty-fjord-37266.herokuapp.com/)](https://mighty-fjord-37266.herokuapp.com/)
 Abstract | Introduction | Main | Technical Details | Conclusions and Further Work | References
 
 
